@@ -1,0 +1,5 @@
+- Vue.js —最新のJavaScriptフレームワーク  
+- Vue-router —ルーティング用  
+- Vuex —状態管理用  
+- Firebase —認証、リアルタイムデータベース、ホスティング用  
+- Vuetify —マテリアルデザインUIを作成するための素晴らしいフレームワーク
